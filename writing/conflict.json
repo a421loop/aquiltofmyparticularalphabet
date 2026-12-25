@@ -1,10 +1,35 @@
 {
  "id": "pmy32xyep4hmfja",
  "title": "conflict",
- "body": [],
+ "body": [
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "dont like the way you make me feel. "
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "it feels selfish"
+    }
+   ]
+  }
+ ],
  "c": "night colors",
  "made": 1798208551537,
- "edited": 1798208693949,
+ "edited": 1798208981679,
  "pin": false,
- "rev": "my3310alnt3l"
+ "rev": "my3376b3fb8v"
 }
