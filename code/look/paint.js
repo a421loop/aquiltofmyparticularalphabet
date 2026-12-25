@@ -25,7 +25,7 @@ const PAINT = (() => {
   const wob = (k, u) => 6 * Math.sin(u * .021 + k * 2.1) + 4 * Math.sin(u * .047 + k * 5.3);
 
   // one patch of the list. its top and bottom edges are shared with its neighbours, so they fit together
-  function row(cv, i, w, h, over, C){
+  function row(cv, i, w, h, over, C, priv){
     const H = h + over * 2; cv.width = w; cv.height = H; const g = cv.getContext('2d'), p = [], side = (s, y) => 6 + 3 * Math.sin((y + i * h) * .035 + s * 2) + 2 * Math.sin((y + i * h) * .08 + s);
     const y0 = x => over + wob(i, x), y1 = x => over + h + wob(i + 1, x);
     for (let x = 6; x <= w - 6; x += 6) p.push([x, y0(x)]);
@@ -33,7 +33,12 @@ const PAINT = (() => {
     for (let x = w - 6; x >= 6; x -= 6) p.push([x, y1(x)]);
     for (let y = y1(0) - 6; y > y0(0) + 3; y -= 6) p.push([side(2, y - over), y]);
     tex(g, CR.polyMask(w, H, p), C.bg, .5); seam(g, p, mix(C.bg, C.raw, .5), 's' + i);
+    if (priv) { const q = []; for (let x = 16; x <= w - 16; x += 8) q.push([x, y0(x) + 9]); for (let y = y0(w) + 17; y < y1(w) - 16; y += 8) q.push([w - side(1, y - over) - 9, y]); for (let x = w - 16; x >= 16; x -= 8) q.push([x, y1(x) - 9]); for (let y = y1(0) - 17; y > y0(0) + 16; y -= 8) q.push([side(2, y - over) + 9, y]); stitches(g, q, 'r' + i); }
   }
+  // a private piece has white stitches all the way round, a little way in from its edge
+  function stitches(g, pts, seed, color = '#ffffff', w = 2.4){ const at = [0], p = [...pts, pts[0]]; for (let i = 1; i < p.length; i++) at.push(at[i - 1] + Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1])); const all = at[at.length - 1], n = Math.max(1, Math.round(all / 17)), step = all / n; let k = 0;
+    const to = d => { while (k > 0 && at[k] > d) k--; while (k < at.length - 2 && at[k + 1] < d) k++; const t = (d - at[k]) / (at[k + 1] - at[k] || 1); return [p[k][0] + (p[k + 1][0] - p[k][0]) * t, p[k][1] + (p[k + 1][1] - p[k][1]) * t]; };
+    for (let i = 0; i < n; i++) CR.line(g, [to(i * step), to(i * step + step * .3), to(i * step + step * .58)], w, color, seed + i, 2, .6); }
   let soil = null;
   function ground(cv, W, H, box, C, rest){
     if (!soil || soil.width !== W || soil.height !== H) { soil = mk(W, H); const g = soil.getContext('2d'); tex(g, null, SOIL, .8); }
@@ -46,7 +51,7 @@ const PAINT = (() => {
     for (let u = 8; u <= h; u += 8) p.push([x + w + .8 * e(u), y + u]);
     for (let u = w; u >= 0; u -= 8) p.push([x + u, y + h + wob(s + 2, u)]);
     for (let u = h - 8; u > 0; u -= 8) p.push([x + .6 * wob(s + 3, u), y + u]);
-    tex(g, CR.polyMask(W, H, p), C.bg, k); if (!C.stitch) { seam(g, p, mix(C.bg, C.raw, .5), 'big' + s, 8); return; }
+    tex(g, CR.polyMask(W, H, p), C.bg, k); if (!C.stitch || C.priv) seam(g, p, mix(C.bg, C.raw, .5), 'big' + s, 8); if (C.priv) { const q = []; for (let u = 14; u <= w - 14; u += 8) q.push([x + u, y + wob(s, u) + 13]); for (let u = 22; u <= h - 14; u += 8) q.push([x + w + .8 * e(u) - 13, y + u]); for (let u = w - 14; u >= 14; u -= 8) q.push([x + u, y + h + wob(s + 2, u) - 13]); for (let u = h - 22; u > 14; u -= 8) q.push([x + .6 * wob(s + 3, u) + 13, y + u]); stitches(g, q, 'pg', '#ffffff', 2.8); } if (!C.stitch) return;
     // or the same stitches as a scrap, a little way in from the edge
     const d = 11, near = (a, b) => Math.abs(a - b) < 26, thread = mix(C.stitch, '#ffffff', .1), at = ([X, Y]) => [X + (near(X, x) ? d : near(X, x + w) ? -d : 0), Y + (near(Y, y) ? d : near(Y, y + h) ? -d : 0)];
     for (let i = 0; i + 1 < p.length; i += 2) CR.line(g, [at(p[i]), at(p[i + 1])], 2.4, thread, 'edge' + i);
@@ -98,5 +103,5 @@ const PAINT = (() => {
   // the sonic ecosystem's own rule: the pink takes you somewhere, cream is something you do, yellow is a favorite. no more colors than these
   const DO = { go: INK, act: '#f2e6cc', keep: '#ffd700' };
 
-  return { DO, pushPin, flip, tex, row, scrap, lined, ground, swatch, icon, frame, basket, combo, SOIL, INK, SOFT: mix(INK, '#ffffff', .7) };
+  return { stitches, DO, pushPin, flip, tex, row, scrap, lined, ground, swatch, icon, frame, basket, combo, SOIL, INK, SOFT: mix(INK, '#ffffff', .7) };
 })();
