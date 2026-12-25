@@ -1,17 +1,12 @@
 {
  "id": "start-here",
  "title": "start here",
- "c": "wildest yolk",
- "made": 1798165930384,
- "edited": 1798165930384,
- "pin": false,
- "rev": "1",
  "body": [
   {
    "t": "p",
    "r": [
     {
-     "s": "This is my writing basket. Every patch on the quilt is something I wrote, and you can open any of them."
+     "s": "This is my writing basket. I want to create a container for myself, that lets me hold the particular color of my heart, with all its intensity instead of relying on people, places, systems, containers that were meant to ignore, erase, u"
     }
    ]
   },
@@ -103,5 +98,10 @@
     }
    ]
   }
- ]
+ ],
+ "c": "wildest yolk",
+ "made": 1798165930384,
+ "edited": 1798182884217,
+ "pin": false,
+ "rev": "my2nntdljm8h"
 }
