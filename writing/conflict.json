@@ -1,10 +1,19 @@
 {
  "id": "pmy32xyep4hmfja",
  "title": "conflict",
- "body": [],
+ "body": [
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "how does someone attach a character?"
+    }
+   ]
+  }
+ ],
  "c": "night colors",
  "made": 1798208551537,
- "edited": 1798208557550,
+ "edited": 1798208686664,
  "pin": false,
- "rev": "my32y31qf8mh"
+ "rev": "my330uo8668r"
 }
