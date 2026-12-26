@@ -68,20 +68,13 @@
    "d": 8,
    "n": "frame three and four",
    "w": "0028596626634532322221110010222333212111422212221221121110000020"
-  },
-  {
-   "t": "snd",
-   "a": "630532e348ad15483b742c8f4d8b7f25",
-   "d": 13.1,
-   "n": "",
-   "w": "0332221211362751111111111111169244145432112111111211111112211112"
   }
  ],
  "c": "dream",
  "made": 1798234951290,
- "edited": 1798243529797,
+ "edited": 1798243536927,
  "pin": false,
- "rev": "my3nrnt12m6u",
+ "rev": "my3nrtb3a54r",
  "files": {
   "68e9abe50618f136a6848cd34b4047d4": "picture.jpg",
   "6ef4eb7108da42243a6e09f35c968b40": "picture-2.jpg",
@@ -95,7 +88,6 @@
   "b4d14c8008da1f77221256722fdb83be": "frame-two.m4a",
   "da6e726064e21dc06576e2c38bdeedb7": "frame-five.m4a",
   "689d5cc110a7e4888447bf585a685302": "frame-six.m4a",
-  "cdcd8752ad326d62256cb32a18002786": "frame-three-and-four.m4a",
-  "630532e348ad15483b742c8f4d8b7f25": "sound.m4a"
+  "cdcd8752ad326d62256cb32a18002786": "frame-three-and-four.m4a"
  }
 }
