@@ -27,14 +27,33 @@
    "t": "p",
    "r": [
     {
-     "s": "I wrote my mother's name on here and realised it was the first time I had written her name in writing i referred to her. I am in disbelief, and boiling in shame.  "
+     "s": "I wrote my mother's name on here and realised it was the first time I had written her name in writing i referred to her. I am in disbelief, and boiling in shame. "
     }
    ]
+  },
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": " "
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "a": "d8d250220cd4690f6619fbc4f7320e26"
   }
  ],
  "c": "vårutstillingen",
  "made": 1798245142598,
- "edited": 1798245271924,
+ "edited": 1798245308326,
  "pin": false,
- "rev": "my3ot01gamja"
+ "rev": "my3ots4msijn",
+ "files": {
+  "d8d250220cd4690f6619fbc4f7320e26": "picture.png"
+ }
 }
