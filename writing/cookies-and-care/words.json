@@ -40,13 +40,20 @@
    "d": 12.5,
    "n": "frame one",
    "w": "0776633439326859334417743233733333386322322111222222211221111122"
+  },
+  {
+   "t": "snd",
+   "a": "b4d14c8008da1f77221256722fdb83be",
+   "d": 9.2,
+   "n": "frame two",
+   "w": "0033332238924332312121111121121111111421122111111111111111111111"
   }
  ],
  "c": "dream",
  "made": 1798234951290,
- "edited": 1798243334764,
+ "edited": 1798243373515,
  "pin": false,
- "rev": "my3nnhbgpsaw",
+ "rev": "my3nob7vbbiw",
  "files": {
   "68e9abe50618f136a6848cd34b4047d4": "picture.jpg",
   "6ef4eb7108da42243a6e09f35c968b40": "picture-2.jpg",
@@ -56,6 +63,7 @@
   "09d6c5741fe3a9fb94924fc4d93cdb48": "picture-6.jpg",
   "d98fb1bbdb08c2fa34de970ffc783161": "picture-7.jpg",
   "f26feacd9ae9906cfc6ac37ae582d319": "picture-8.jpg",
-  "a714ae992bc759ef469dace37daba551": "frame-one.m4a"
+  "a714ae992bc759ef469dace37daba551": "frame-one.m4a",
+  "b4d14c8008da1f77221256722fdb83be": "frame-two.m4a"
  }
 }
