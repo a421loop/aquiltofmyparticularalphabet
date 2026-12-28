@@ -14,14 +14,35 @@
    "t": "p",
    "r": [
     {
-     "s": ".\"theories and produce new knowledge through listening practices\" "
+     "s": "#walking-paper"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "\"theories and produce new knowledge through listening practices\" "
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "r": [
+    {
+     "s": "I am thinking of the walking idea and else - i should start on that",
+     "i": 1
     }
    ]
   }
  ],
  "c": "design therapy",
  "made": 1798492426643,
- "edited": 1798492482171,
+ "edited": 1798492516894,
  "pin": false,
- "rev": "my7rzkorh1v0"
+ "rev": "my7s0bha60jm"
 }
