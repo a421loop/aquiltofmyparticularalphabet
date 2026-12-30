@@ -46,13 +46,37 @@
      "s": "\nSo many stories of where I've been\nAnd how I got to where I am\n\n[Chorus]\nBut these stories don't mean anything\nWhen you've got no one to tell them to, it's true"
     }
    ]
+  },
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "Nomadland "
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "“What’s Remembered, Lives”"
+    }
+   ]
   }
  ],
  "c": "berry",
  "made": 1798666655496,
- "edited": 1798667409450,
+ "edited": 1798667478257,
  "pin": false,
- "rev": "myao4vfufoeh",
+ "rev": "myao6cj5kly7",
  "files": {
   "ec2466721a05a39a1f5c408adf8a96de": "sound.m4a"
  }
