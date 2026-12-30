@@ -20,13 +20,25 @@
     0.2887,
     -217
    ]
+  },
+  {
+   "t": "p",
+   "r": [
+    {
+     "s": "All of these lines across my face\nTell you the story of who I am",
+     "u": "https://genius.com/4433717/Brandi-carlile-the-story/All-of-these-lines-across-my-face-tell-you-the-story-of-who-i-am"
+    },
+    {
+     "s": "\nSo many stories of where I've been\nAnd how I got to where I am\n\n[Chorus]\nBut these stories don't mean anything\nWhen you've got no one to tell them to, it's true\nI was made for you"
+    }
+   ]
   }
  ],
  "c": "berry",
  "made": 1798666655496,
- "edited": 1798667070312,
+ "edited": 1798667110921,
  "pin": false,
- "rev": "myanxlrctnd9",
+ "rev": "myanyh3dtgw3",
  "files": {
   "efb890c7e654c41fbb0b8b0c47ea2c77": "sound.m4a"
  }
