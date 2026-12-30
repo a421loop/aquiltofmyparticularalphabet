@@ -25,7 +25,13 @@
    "n": 1,
    "r": [
     {
-     "s": "Things about we only exist in each other's eyes. "
+     "s": "The",
+     "k": {
+      "a": "ec2466721a05a39a1f5c408adf8a96de"
+     }
+    },
+    {
+     "s": " Story. "
     }
    ]
   },
@@ -44,9 +50,9 @@
  ],
  "c": "berry",
  "made": 1798666655496,
- "edited": 1798667331160,
+ "edited": 1798667361728,
  "pin": false,
- "rev": "myao37146440",
+ "rev": "myao3um84mv5",
  "files": {
   "ec2466721a05a39a1f5c408adf8a96de": "sound.m4a"
  }
