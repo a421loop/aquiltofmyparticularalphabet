@@ -59,7 +59,7 @@
    "t": "p",
    "r": [
     {
-     "s": "Nomadland "
+     "s": "Nomadland Epilogue: “What’s Remembered, Lives”"
     }
    ]
   },
@@ -67,16 +67,20 @@
    "t": "p",
    "r": [
     {
-     "s": "“What’s Remembered, Lives”"
+     "s": "\"Bo never knew his parents, and we never had kids. If I didn't stay, if I left, it would be like he never existed. I couldn't pack up and move on. He loved Empire. He loved his work so much. He loved being there. Everybody loved him. So I stayed. Same town, same house. It's like my dad used to say, 'What's remembered lives.' I maybe spent too much of my life just remembering, Bob.\"",
+     "b": 1
+    },
+    {
+     "s": "​"
     }
    ]
   }
  ],
  "c": "berry",
  "made": 1798666655496,
- "edited": 1798667478257,
+ "edited": 1798667544102,
  "pin": false,
- "rev": "myao6cj5kly7",
+ "rev": "myao7rc663kr",
  "files": {
   "ec2466721a05a39a1f5c408adf8a96de": "sound.m4a"
  }
