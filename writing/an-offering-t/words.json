@@ -6,6 +6,7 @@
    "t": "meta",
    "context": "Sitting on The Couch",
    "media": "Come See Me In The Good Light Documentary",
+   "feeling": "wonder at how lightly we take our life",
    "ad": 1798666720814
   },
   {
@@ -17,8 +18,8 @@
    "look": "thread",
    "ad": 1798667035631,
    "at": [
-    0.2887,
-    -217
+    0.5239,
+    -215
    ]
   },
   {
@@ -49,9 +50,9 @@
  ],
  "c": "berry",
  "made": 1798666655496,
- "edited": 1798667188055,
+ "edited": 1798667221228,
  "pin": false,
- "rev": "myao04lzcgzj",
+ "rev": "myao0u7glo2g",
  "files": {
   "efb890c7e654c41fbb0b8b0c47ea2c77": "sound.m4a"
  }
