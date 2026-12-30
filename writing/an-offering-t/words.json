@@ -10,8 +10,15 @@
    "ad": 1798666720814
   },
   {
-   "t": "p",
-   "r": []
+   "t": "snd",
+   "a": "ec2466721a05a39a1f5c408adf8a96de",
+   "d": 38.7,
+   "n": "",
+   "w": "3211223333323655544333656344335443532225343223343544359233321110",
+   "look": "thread",
+   "wd": 420,
+   "q": 7.32,
+   "ad": 1798667302813
   },
   {
    "t": "h",
@@ -30,14 +37,17 @@
      "u": "https://genius.com/4433717/Brandi-carlile-the-story/All-of-these-lines-across-my-face-tell-you-the-story-of-who-i-am"
     },
     {
-     "s": "\nSo many stories of where I've been\nAnd how I got to where I am\n\n[Chorus]\nBut these stories don't mean anything\nWhen you've got no one to tell them to, it's true\nI was made for you"
+     "s": "\nSo many stories of where I've been\nAnd how I got to where I am\n\n[Chorus]\nBut these stories don't mean anything\nWhen you've got no one to tell them to, it's true"
     }
    ]
   }
  ],
  "c": "berry",
  "made": 1798666655496,
- "edited": 1798667245113,
+ "edited": 1798667322644,
  "pin": false,
- "rev": "myao1cmx11p6"
+ "rev": "myao30gkqa02",
+ "files": {
+  "ec2466721a05a39a1f5c408adf8a96de": "sound.m4a"
+ }
 }
