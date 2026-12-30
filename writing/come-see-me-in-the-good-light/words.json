@@ -23,6 +23,19 @@
   },
   {
    "t": "p",
+   "r": []
+  },
+  {
+   "t": "h",
+   "n": 1,
+   "r": [
+    {
+     "s": "Things about we only exist in each other's eyes. "
+    }
+   ]
+  },
+  {
+   "t": "p",
    "r": [
     {
      "s": "All of these lines across my face\nTell you the story of who I am",
@@ -36,9 +49,9 @@
  ],
  "c": "berry",
  "made": 1798666655496,
- "edited": 1798667110921,
+ "edited": 1798667152269,
  "pin": false,
- "rev": "myanyh3dtgw3",
+ "rev": "myanzczxvllq",
  "files": {
   "efb890c7e654c41fbb0b8b0c47ea2c77": "sound.m4a"
  }
