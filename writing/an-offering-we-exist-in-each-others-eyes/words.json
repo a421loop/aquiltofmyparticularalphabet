@@ -67,9 +67,17 @@
    "t": "p",
    "r": [
     {
-     "s": "\"Bo never knew his parents, and we never had kids. If I didn't stay, if I left, it would be like he never existed. I couldn't pack up and move on. He loved Empire. He loved his work so much. He loved being there. Everybody loved him. So I stayed. Same town, same house. It's like my dad used to say, 'What's remembered lives.' I maybe spent too much of my life just remembering, Bob.\"",
-     "b": 1
-    },
+     "s": "\"Bo never knew his parents, and we never had kids. If I didn't stay, if I left, it would be like he never existed. I couldn't pack up and move on. He loved Empire. He loved his work so much. He loved being there. Everybody loved him. So I stayed. Same town, same house. It's like my dad used to say, 'What's remembered lives.' I maybe spent too much of my life just remembering, Bob.\""
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "r": []
+  },
+  {
+   "t": "p",
+   "r": [
     {
      "s": "​"
     }
@@ -78,9 +86,9 @@
  ],
  "c": "berry",
  "made": 1798666655496,
- "edited": 1798667544102,
+ "edited": 1798667555153,
  "pin": false,
- "rev": "myao7rc663kr",
+ "rev": "myao7zv5adqv",
  "files": {
   "ec2466721a05a39a1f5c408adf8a96de": "sound.m4a"
  }
